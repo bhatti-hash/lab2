@@ -5,6 +5,8 @@ public class main {
     public static void main(String[] args) {
         // Create a Scanner object to read input from the console
         Scanner scanner = new Scanner(System.in); 
+        int y=30;
+        int x=40;
         
         System.out.print("Enter the first number: ");
         // Read the first integer from the user
